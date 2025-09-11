@@ -1,5 +1,5 @@
 
-# 🎨 Real-time Watercolorizer with OpenCV  
+# 🎨 Real-time Watercolorizer/Cartoonizer with OpenCV  
 
 This project uses **OpenCV** to apply a watercolor painting effect to your webcam feed in real-time.  
 You can also save the watercolorized images directly from the live feed.  
